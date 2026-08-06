@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Prabesh Nepal</title>
+  <meta name="description" content="Contact Prabesh Nepal about backend development and AI/ML opportunities.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" 
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <span class="nav-name">
+        <a href="index.html">Prabesh Nepal</a>
+      </span>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>        
+        <li><a class="nav-cta active">Contact</a></li>
+      </ul>
+      <button 
+        class="hamburger" 
+        id="hamburger" 
+        aria-label="Toggle menu" 
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section class="section page-section section-alt">
+      <div class="container">
+        <div class="section-label" id="contact">05 — Contact</div>
+
+        <div class="contact-grid">
+          <!-- Contact Text -->
+          <div class="contact-text">
+            <h2>
+              Let's work  <em>together</em>
+            </h2><br>
+
+            <div class="about-details">
+              <dl class="detail-list">
+                <div>
+                  <dt>Location</dt>
+                  <dd>Bhadrapur-1, Jhapa, Nepal</dd>
+                </div>
+                <div>
+                  <dt>Email</dt>
+                  <dd><a href="mailto:prabeshnepal0@gmail.com">prabeshnepal0@gmail.com</a></dd>
+                </div>
+                <div>
+                  <dt>Phone</dt>
+                  <dd>+977 9815946526</dd>
+                </div>
+                <div>
+                  <dt>Education</dt>
+                  <dd>B.Sc. CSIT — Mechi Multiple Campus (8th Sem)</dd>
+                </div>
+                <div>
+                  <dt>Website</dt>
+                  <dd>
+                    <a href="https://prabeshnepal.com.np" target="_blank" rel="noopener">
+                      prabeshnepal.com.np ↗
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+            </div>
+
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me more..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary">Send Message</button>
+            <div id="form-feedback" class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Prabesh Nepal</span>
+      <a href="index.html" class="back-top">Home</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

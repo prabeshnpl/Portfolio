@@ -35,11 +35,19 @@
 html { scroll-behavior: smooth; font-size: 16px; }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - var(--nav-h));
   font-family: var(--font-body);
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.65;
   padding-top: var(--nav-h);
+}
+
+main,
+.hero {
+  flex: 1;
 }
 
 a { color: var(--link); text-decoration: none; }
@@ -516,7 +524,7 @@ img { display: block; max-width: 100%; }
   color: var(--text-light);
 }
 
-.timeline-bullets a { color: var(--text-muted); font-style: italic; }
+.timeline-bullets a { color: var(--status-live); font-style: italic; font-size: medium;}
 .timeline-bullets a:hover { color: var(--text); }
 
 /* ─── Projects ────────────────────────────────────── */
@@ -537,6 +545,10 @@ img { display: block; max-width: 100%; }
   flex-direction: column;
   gap: 12px;
   transition: background 0.2s var(--ease);
+  text-align: left;
+}
+
+.project-card p{
   text-align: justify;
 }
 
@@ -658,7 +670,7 @@ img { display: block; max-width: 100%; }
 /* ─── Contact ─────────────────────────────────────── */
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1.6fr;
+  grid-template-columns: 1fr 1fr;
   gap: 64px;
   align-items: start;
 }
@@ -755,6 +767,7 @@ img { display: block; max-width: 100%; }
 /* ─── Footer ──────────────────────────────────────── */
 footer {
   border-top: 1px solid var(--border);
+  min-height: 80px;
   padding: 24px 0;
 }
 
@@ -764,10 +777,10 @@ footer {
   align-items: center;
 }
 
-footer span { font-size: 0.82rem; color: var(--text-light); }
+footer span { font-size: 1rem; color: var(--text-light); }
 
 .back-top {
-  font-size: 0.8rem;
+  font-size: 1rem;
   color: var(--text-muted);
   transition: color 0.2s;
 }

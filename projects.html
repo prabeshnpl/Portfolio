@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Prabesh Nepal</title>
+  <meta name="description" content="Selected projects by Prabesh Nepal.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" 
+    rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <span class="nav-name">
+        <a href="index.html">Prabesh Nepal</a>
+      </span>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a class="active" href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>        
+        <li><a href="contact.html" class="nav-cta">Contact</a></li>
+      </ul>
+      <button 
+        class="hamburger" 
+        id="hamburger" 
+        aria-label="Toggle menu" 
+        aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <section class="section page-section section-alt">
+      <div class="container">
+        <div class="section-label">02 — Projects</div>
+        <h1 class="section-title">Selected Work</h1>
+
+        <div class="projects-grid">
+          
+          <!-- Activity Management System -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">Docker</span>
+                <span class="tag">Django</span>
+                <span class="tag">React</span>
+              </div>
+              <span class="project-status model">Repo</span>
+            </div>
+            <h2>Activity Management System</h2>
+            <p>
+              Multi-tenant system for individuals, families, or organizations to track work and finance activities.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/prabeshnpl/Personal-Activity-Manager.git" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- Student-Grade-Manager -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">C++</span>
+              </div>
+              <span class="project-status live">Repo</span>
+            </div>
+            <h2>Student-Grade-Manager</h2>
+            <p>
+              A console-based C++ application for managing student records and course grades: add students, log grades per course, search by ID, compute GPA, and persist everything to a plain-text file.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/prabeshnpl/Student-Grade-Manager" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- Interactive-CLI-File-Explorer -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">C++</span>
+              </div>
+              <span class="project-status live">Repo</span>
+            </div>
+            <h2>Interactive-CLI-File-Explorer</h2>
+            <p>
+              A console-based C++17 utility for navigating the filesystem, listing directory contents, recursively searching for files by name or extension, and inspecting file metadata (size, type, last-modified date, permissions) — all built on std::filesystem.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/prabeshnpl/Interactive-CLI-File-Explorer" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+          
+          <!-- Chat App -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">Django</span>
+                <span class="tag">WebSockets</span>
+                <span class="tag">WebRTC</span>
+              </div>
+              <span class="project-status live">Live</span>
+            </div>
+            <h2>Chat App</h2>
+            <p>
+              Real-time web application with private &amp; group chat, voice messages, 
+              and WebRTC calls — built with Django Channels.
+            </p>
+            <div class="project-links">
+              <a href="https://chat-app-vtpp.onrender.com/" target="_blank" rel="noopener">Try Live ↗</a>
+              <a href="https://github.com/prabeshnpl/Chat-App" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+          
+          <!-- KINMEL E-Commerce -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">Django</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">HTML/CSS</span>
+              </div>
+              <span class="project-status live">Live</span>
+            </div>
+            <h2>KINMEL — E-Commerce</h2>
+            <p>
+              A functional e-commerce site demonstrating end-to-end shopping flow, product listings, and order handling.
+            </p>
+            <div class="project-links">
+              <a href="https://kinmel-7777.onrender.com" target="_blank" rel="noopener">Try Live ↗</a>
+              <a href="https://github.com/prabeshnpl/E-commerce" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- Spam Detection Model -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">SVM</span>
+                <span class="tag">Scikit-learn</span>
+              </div>
+              <span class="project-status model">Model</span>
+            </div>
+            <h2>Spam Detection Model</h2>
+            <p>
+              AI model using a Support Vector Machine to classify messages as spam or legitimate with high accuracy.
+            </p>
+            <div class="project-links">
+              <a href="static/models/spam_detection_model.pkl" download>Download Model ↓</a>
+              <a href="https://bit.ly/3GxeJ3V" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- Sentiment Analysis Model -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">Sk-Learn</span>
+                <span class="tag">SVM</span>
+                <span class="tag">Naive Bayes</span>
+              </div>
+              <span class="project-status model">Model</span>
+            </div>
+            <h2>Sentiment Analysis Model</h2>
+            <p>
+              AI model using Naive Bayes and Support Vector Machine to classify whether a
+              messages or comments carries "Postive", "Negative" or "Neutral" sentiment.
+            </p>
+            <div class="project-links">
+              <a href="https://github.com/prabeshnpl/Sentiment-Analysis.git" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- Linear Regression -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">NumPy</span>
+                <span class="tag">Math</span>
+              </div>
+              <span class="project-status model">PDF</span>
+            </div>
+            <h2>Linear Regression from Scratch</h2>
+            <p>
+              From-scratch implementation of linear regression with mathematical derivations and detailed documentation.
+            </p>
+            <div class="project-links">
+              <a href="static/cv/Linear Regression Notes.pdf" download>Get PDF ↓</a>
+              <a href="https://github.com/prabeshnpl/Linear-Regression-scratch" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+
+          <!-- Ludo Game -->
+          <article class="project-card">
+            <div class="project-header">
+              <div class="project-tags">
+                <span class="tag">Flutter</span>
+                <span class="tag">Dart</span>
+                <span class="tag">Mobile</span>
+              </div>
+              <span class="project-status beta">Beta</span>
+            </div>
+            <h2>Ludo Game</h2>
+            <p>
+              Mobile recreation of the classic Ludo board game with core gameplay implemented. Built with Flutter.
+            </p>
+            <div class="project-links">
+              <a href="static/apk/app-release.apk" download>Get APK ↓</a>
+              <a href="https://github.com/prabeshnpl/flutter_ludo" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Prabesh Nepal</span>
+      <a href="index.html" class="back-top">Home</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+</html>

@@ -2,7 +2,9 @@
   'use strict';
 
   // ── EmailJS Init ──────────────────────────────────
-  emailjs.init({ publicKey: 'C8U82Dmex07CBDRni' });
+  if (typeof emailjs !== 'undefined' && emailjs && typeof emailjs.init === 'function') {
+    emailjs.init({ publicKey: 'C8U82Dmex07CBDRni' });
+  }
 
   // ── Hamburger / Mobile Nav ─────────────────────────
   const hamburger = document.getElementById('hamburger');
@@ -23,14 +25,21 @@
   // ── Active Nav Link on Scroll ─────────────────────
   const sections   = document.querySelectorAll('section[id]');
   const navAnchors = document.querySelectorAll('.nav-links a[href^="#"]');
+  const singleAboutLanding = navAnchors.length === 1 && navAnchors[0].getAttribute('href') === '#about';
 
   function setActiveLink() {
+    if (!navAnchors.length) return;
+
     const scrollY = window.scrollY + 90;
     let current = '';
 
     sections.forEach(sec => {
       if (scrollY >= sec.offsetTop) current = sec.id;
     });
+
+    if (singleAboutLanding && current === 'home') {
+      current = 'about';
+    }
 
     navAnchors.forEach(a => {
       a.classList.remove('active');
