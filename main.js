@@ -91,4 +91,34 @@
       }
     });
   }
+
+  // ── Projects Filter Buttons ──────────────────────
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const categories = document.querySelectorAll('.projects-category');
+
+  if (filterBtns.length && categories.length) {
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+
+        // update active state
+        filterBtns.forEach(b => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+
+        // show/hide categories
+        categories.forEach(cat => {
+          if (filter === 'all') {
+            cat.style.display = '';
+          } else {
+            cat.style.display = (cat.id === filter) ? '' : 'none';
+          }
+        });
+        // scroll to top of projects section for better UX on small screens
+        const sectionTop = document.querySelector('.section.page-section');
+        if (sectionTop) sectionTop.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+  }
 })();

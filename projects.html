@@ -58,181 +58,216 @@
         <div class="section-label">02 — Projects</div>
         <h1 class="section-title">Selected Work</h1>
 
+        <div class="projects-toolbar">
+          <div class="projects-filters">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="fullstack" aria-pressed="false">Fullstack</button>
+            <button class="filter-btn" data-filter="ml" aria-pressed="false">ML</button>
+            <button class="filter-btn" data-filter="cpp" aria-pressed="false">C++</button>
+            <button class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button class="filter-btn" data-filter="other" aria-pressed="false">Other</button>
+          </div>
+        </div>
+
         <div class="projects-grid">
-          
-          <!-- Activity Management System -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">Docker</span>
-                <span class="tag">Django</span>
-                <span class="tag">React</span>
-              </div>
-              <span class="project-status model">Repo</span>
-            </div>
-            <h2>Activity Management System</h2>
-            <p>
-              Multi-tenant system for individuals, families, or organizations to track work and finance activities.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/prabeshnpl/Personal-Activity-Manager.git" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
 
-          <!-- Student-Grade-Manager -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">C++</span>
-              </div>
-              <span class="project-status live">Repo</span>
-            </div>
-            <h2>Student-Grade-Manager</h2>
-            <p>
-              A console-based C++ application for managing student records and course grades: add students, log grades per course, search by ID, compute GPA, and persist everything to a plain-text file.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/prabeshnpl/Student-Grade-Manager" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
+          <!-- Fullstack -->
+          <div class="projects-category" id="fullstack">
+            <h3 class="category-title">Fullstack</h3>
+            <div class="category-grid">
+              <!-- Activity Management System -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">Docker</span>
+                    <span class="tag">Django</span>
+                    <span class="tag">React</span>
+                  </div>
+                  <span class="project-status model">Repo</span>
+                </div>
+                <h2>Activity Management System</h2>
+                <p>
+                  Multi-tenant system for individuals, families, or organizations to track work and finance activities.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/prabeshnpl/Personal-Activity-Manager.git" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
 
-          <!-- Interactive-CLI-File-Explorer -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">C++</span>
-              </div>
-              <span class="project-status live">Repo</span>
-            </div>
-            <h2>Interactive-CLI-File-Explorer</h2>
-            <p>
-              A console-based C++17 utility for navigating the filesystem, listing directory contents, recursively searching for files by name or extension, and inspecting file metadata (size, type, last-modified date, permissions) — all built on std::filesystem.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/prabeshnpl/Interactive-CLI-File-Explorer" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-          
-          <!-- Chat App -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">Django</span>
-                <span class="tag">WebSockets</span>
-                <span class="tag">WebRTC</span>
-              </div>
-              <span class="project-status live">Live</span>
-            </div>
-            <h2>Chat App</h2>
-            <p>
-              Real-time web application with private &amp; group chat, voice messages, 
-              and WebRTC calls — built with Django Channels.
-            </p>
-            <div class="project-links">
-              <a href="https://chat-app-vtpp.onrender.com/" target="_blank" rel="noopener">Try Live ↗</a>
-              <a href="https://github.com/prabeshnpl/Chat-App" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
-          
-          <!-- KINMEL E-Commerce -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">Django</span>
-                <span class="tag">SQLite</span>
-                <span class="tag">HTML/CSS</span>
-              </div>
-              <span class="project-status live">Live</span>
-            </div>
-            <h2>KINMEL — E-Commerce</h2>
-            <p>
-              A functional e-commerce site demonstrating end-to-end shopping flow, product listings, and order handling.
-            </p>
-            <div class="project-links">
-              <a href="https://kinmel-7777.onrender.com" target="_blank" rel="noopener">Try Live ↗</a>
-              <a href="https://github.com/prabeshnpl/E-commerce" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
+              <!-- Chat App -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">Django</span>
+                    <span class="tag">WebSockets</span>
+                    <span class="tag">WebRTC</span>
+                  </div>
+                  <span class="project-status live">Live</span>
+                </div>
+                <h2>Chat App</h2>
+                <p>
+                  Real-time web application with private &amp; group chat, voice messages, 
+                  and WebRTC calls — built with Django Channels.
+                </p>
+                <div class="project-links">
+                  <a href="https://chat-app-vtpp.onrender.com/" target="_blank" rel="noopener">Try Live ↗</a>
+                  <a href="https://github.com/prabeshnpl/Chat-App" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
 
-          <!-- Spam Detection Model -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">Python</span>
-                <span class="tag">SVM</span>
-                <span class="tag">Scikit-learn</span>
-              </div>
-              <span class="project-status model">Model</span>
+              <!-- KINMEL E-Commerce -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">Django</span>
+                    <span class="tag">SQLite</span>
+                    <span class="tag">HTML/CSS</span>
+                  </div>
+                  <span class="project-status live">Live</span>
+                </div>
+                <h2>KINMEL — E-Commerce</h2>
+                <p>
+                  A functional e-commerce site demonstrating end-to-end shopping flow, product listings, and order handling.
+                </p>
+                <div class="project-links">
+                  <a href="https://kinmel-7777.onrender.com" target="_blank" rel="noopener">Try Live ↗</a>
+                  <a href="https://github.com/prabeshnpl/E-commerce" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
             </div>
-            <h2>Spam Detection Model</h2>
-            <p>
-              AI model using a Support Vector Machine to classify messages as spam or legitimate with high accuracy.
-            </p>
-            <div class="project-links">
-              <a href="static/models/spam_detection_model.pkl" download>Download Model ↓</a>
-              <a href="https://bit.ly/3GxeJ3V" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
+          </div>
 
-          <!-- Sentiment Analysis Model -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">Sk-Learn</span>
-                <span class="tag">SVM</span>
-                <span class="tag">Naive Bayes</span>
-              </div>
-              <span class="project-status model">Model</span>
-            </div>
-            <h2>Sentiment Analysis Model</h2>
-            <p>
-              AI model using Naive Bayes and Support Vector Machine to classify whether a
-              messages or comments carries "Postive", "Negative" or "Neutral" sentiment.
-            </p>
-            <div class="project-links">
-              <a href="https://github.com/prabeshnpl/Sentiment-Analysis.git" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
+          <!-- Machine Learning -->
+          <div class="projects-category" id="ml">
+            <h3 class="category-title">ML</h3>
+            <div class="category-grid">
+              <!-- Spam Detection Model -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">SVM</span>
+                    <span class="tag">Scikit-learn</span>
+                  </div>
+                  <span class="project-status model">Model</span>
+                </div>
+                <h2>Spam Detection Model</h2>
+                <p>
+                  AI model using a Support Vector Machine to classify messages as spam or legitimate with high accuracy.
+                </p>
+                <div class="project-links">
+                  <a href="static/ML/spam_detection_model.pkl" download>Download Model ↓</a>
+                  <a href="https://bit.ly/3GxeJ3V" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
 
-          <!-- Linear Regression -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">Python</span>
-                <span class="tag">NumPy</span>
-                <span class="tag">Math</span>
-              </div>
-              <span class="project-status model">PDF</span>
-            </div>
-            <h2>Linear Regression from Scratch</h2>
-            <p>
-              From-scratch implementation of linear regression with mathematical derivations and detailed documentation.
-            </p>
-            <div class="project-links">
-              <a href="static/cv/Linear Regression Notes.pdf" download>Get PDF ↓</a>
-              <a href="https://github.com/prabeshnpl/Linear-Regression-scratch" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </article>
+              <!-- Sentiment Analysis Model -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">Sk-Learn</span>
+                    <span class="tag">SVM</span>
+                    <span class="tag">Naive Bayes</span>
+                  </div>
+                  <span class="project-status model">Model</span>
+                </div>
+                <h2>Sentiment Analysis Model</h2>
+                <p>
+                  AI model using Naive Bayes and Support Vector Machine to classify whether a
+                  messages or comments carries "Postive", "Negative" or "Neutral" sentiment.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/prabeshnpl/Sentiment-Analysis.git" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
 
-          <!-- Ludo Game -->
-          <article class="project-card">
-            <div class="project-header">
-              <div class="project-tags">
-                <span class="tag">Flutter</span>
-                <span class="tag">Dart</span>
-                <span class="tag">Mobile</span>
-              </div>
-              <span class="project-status beta">Beta</span>
+              <!-- Linear Regression -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">Python</span>
+                    <span class="tag">NumPy</span>
+                    <span class="tag">Math</span>
+                  </div>
+                  <span class="project-status model">PDF</span>
+                </div>
+                <h2>Linear Regression from Scratch</h2>
+                <p>
+                  From-scratch implementation of linear regression with mathematical derivations and detailed documentation.
+                </p>
+                <div class="project-links">
+                  <a href="static/ML/Linear Regression Notes.pdf" download>Get PDF ↓</a>
+                  <a href="https://github.com/prabeshnpl/Linear-Regression-scratch" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
             </div>
-            <h2>Ludo Game</h2>
-            <p>
-              Mobile recreation of the classic Ludo board game with core gameplay implemented. Built with Flutter.
-            </p>
-            <div class="project-links">
-              <a href="static/apk/app-release.apk" download>Get APK ↓</a>
-              <a href="https://github.com/prabeshnpl/flutter_ludo" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+
+          <!-- C++ Projects -->
+          <div class="projects-category" id="cpp">
+            <h3 class="category-title">C++</h3>
+            <div class="category-grid">
+              <!-- Student-Grade-Manager -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">C++</span>
+                  </div>
+                  <span class="project-status live">Repo</span>
+                </div>
+                <h2>Student-Grade-Manager</h2>
+                <p>
+                  A console-based C++ application for managing student records and course grades: add students, log grades per course, search by ID, compute GPA, and persist everything to a plain-text file.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/prabeshnpl/Student-Grade-Manager" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
+
+              <!-- Interactive-CLI-File-Explorer -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">C++</span>
+                  </div>
+                  <span class="project-status live">Repo</span>
+                </div>
+                <h2>Interactive-CLI-File-Explorer</h2>
+                <p>
+                  A console-based C++17 utility for navigating the filesystem, listing directory contents, recursively searching for files by name or extension, and inspecting file metadata (size, type, last-modified date, permissions) — all built on std::filesystem.
+                </p>
+                <div class="project-links">
+                  <a href="https://github.com/prabeshnpl/Interactive-CLI-File-Explorer" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
             </div>
-          </article>
+          </div>
+
+          <!-- Mobile -->
+          <div class="projects-category" id="mobile">
+            <h3 class="category-title">Mobile</h3>
+            <div class="category-grid">
+              <!-- Ludo Game -->
+              <article class="project-card">
+                <div class="project-header">
+                  <div class="project-tags">
+                    <span class="tag">Flutter</span>
+                    <span class="tag">Dart</span>
+                    <span class="tag">Mobile</span>
+                  </div>
+                  <span class="project-status beta">Beta</span>
+                </div>
+                <h2>Ludo Game</h2>
+                <p>
+                  Mobile recreation of the classic Ludo board game with core gameplay implemented. Built with Flutter.
+                </p>
+                <div class="project-links">
+                  <a href="static/apk/app-release.apk" download>Get APK ↓</a>
+                  <a href="https://github.com/prabeshnpl/flutter_ludo" target="_blank" rel="noopener">GitHub ↗</a>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
     </section>
